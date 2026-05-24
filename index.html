@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Agent 赚钱模式追踪器 2026</title>
+<style>
+  :root {
+    --bg: #0a0e1a;
+    --card: #111827;
+    --border: #1f2937;
+    --accent: #6366f1;
+    --green: #10b981;
+    --yellow: #f59e0b;
+    --red: #ef4444;
+    --text: #e2e8f0;
+    --muted: #64748b;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--text); font-family: 'Segoe UI', system-ui, sans-serif; min-height: 100vh; }
+  .header { background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); padding: 32px 24px; text-align: center; }
+  .header h1 { font-size: 1.8rem; font-weight: 700; }
+  .header p { color: rgba(255,255,255,0.8); margin-top: 8px; font-size: 0.95rem; }
+  .badge { display: inline-block; background: rgba(255,255,255,0.2); border-radius: 999px; padding: 4px 14px; font-size: 0.75rem; margin-top: 10px; }
+  .container { max-width: 900px; margin: 0 auto; padding: 24px 16px; }
+  .section-title { font-size: 1rem; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.1em; margin: 28px 0 14px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px; transition: transform 0.15s; }
+  .card:hover { transform: translateY(-2px); border-color: var(--accent); }
+  .card-header { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+  .card-icon { font-size: 1.4rem; }
+  .card-title { font-weight: 600; font-size: 0.95rem; }
+  .revenue { font-size: 1.3rem; font-weight: 700; color: var(--green); }
+  .revenue-sub { font-size: 0.75rem; color: var(--muted); }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .tag { background: rgba(99,102,241,0.15); color: #a5b4fc; border-radius: 6px; padding: 2px 8px; font-size: 0.72rem; }
+  .desc { font-size: 0.82rem; color: var(--muted); margin-top: 8px; line-height: 1.5; }
+  .difficulty { display: flex; align-items: center; gap: 6px; margin-top: 10px; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; }
+  .dot.easy { background: var(--green); }
+  .dot.medium { background: var(--yellow); }
+  .dot.hard { background: var(--red); }
+  .diff-label { font-size: 0.75rem; color: var(--muted); }
+  .stats-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 8px; }
+  .stat-box { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 16px; text-align: center; }
+  .stat-num { font-size: 1.5rem; font-weight: 700; color: var(--accent); }
+  .stat-label { font-size: 0.75rem; color: var(--muted); margin-top: 4px; }
+  .footer { text-align: center; padding: 24px; color: var(--muted); font-size: 0.8rem; border-top: 1px solid var(--border); margin-top: 32px; }
+  .live-badge { display: inline-flex; align-items: center; gap: 6px; }
+  .pulse { width: 8px; height: 8px; border-radius: 50%; background: var(--green); animation: pulse 2s infinite; }
+  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.3; } }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>🤖 AI Agent 赚钱模式追踪器</h1>
+  <p>2026 年真实可用的 5 种 AI Agent 商业模式</p>
+  <span class="badge">📊 基于 IndieHackers / BetOnAI 数据 · 2026 年 5 月</span>
+</div>
+<div class="container">
+  <div class="stats-row">
+    <div class="stat-box">
+      <div class="stat-num">$5.7B</div>
+      <div class="stat-label">2026年AI创作者经济规模</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-num">$2K–$20K</div>
+      <div class="stat-label">Agent服务月均收入范围</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-num">4周</div>
+      <div class="stat-label">首个客户平均落地周期</div>
+    </div>
+  </div>
+
+  <div class="section-title">🏆 5 大验证商业模式</div>
+  <div class="grid" id="models"></div>
+
+  <div class="section-title">💡 快速启动路线图</div>
+  <div class="card" style="margin-bottom:16px;">
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;text-align:center;">
+      <div>
+        <div style="font-size:1.5rem;margin-bottom:6px;">🔍</div>
+        <div style="font-weight:600;font-size:0.85rem;">Week 1</div>
+        <div style="font-size:0.75rem;color:#64748b;margin-top:4px;">选垂直赛道<br>调研竞品痛点</div>
+      </div>
+      <div>
+        <div style="font-size:1.5rem;margin-bottom:6px;">🛠️</div>
+        <div style="font-weight:600;font-size:0.85rem;">Week 2</div>
+        <div style="font-size:0.75rem;color:#64748b;margin-top:4px;">搭建 MVP<br>用 n8n/Zapier</div>
+      </div>
+      <div>
+        <div style="font-size:1.5rem;margin-bottom:6px;">🎯</div>
+        <div style="font-weight:600;font-size:0.85rem;">Week 3</div>
+        <div style="font-size:0.75rem;color:#64748b;margin-top:4px;">找 3 个免费<br>Beta 用户</div>
+      </div>
+      <div>
+        <div style="font-size:1.5rem;margin-bottom:6px;">💰</div>
+        <div style="font-weight:600;font-size:0.85min;font-size:0.85rem;">Week 4</div>
+        <div style="font-size:0.75rem;color:#64748b;margin-top:4px;">转付费<br>定价 $500/mo</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-title">🔗 推荐工具栈</div>
+  <div class="grid">
+    <div class="card">
+      <div class="card-header"><span class="card-icon">⚙️</span><span class="card-title">工作流自动化</span></div>
+      <div class="desc">n8n（开源）· Zapier · Make.com<br>构建无代码 Agent 流水线</div>
+    </div>
+    <div class="card">
+      <div class="card-header"><span class="card-icon">🧠</span><span class="card-title">LLM 核心</span></div>
+      <div class="desc">Claude Sonnet 4 · GPT-5 · Gemini 3.5 Flash<br>按 token 成本选型</div>
+    </div>
+    <div class="card">
+      <div class="card-header"><span class="card-icon">🚀</span><span class="card-title">部署&展示</span></div>
+      <div class="desc">Vercel Serverless · Supabase · GitHub Pages<br>零成本上线 MVP</div>
+    </div>
+  </div>
+</div>
+<div class="footer">
+  <div class="live-badge"><span class="pulse"></span> 数据来源：IndieHackers · BetOnAI · ShareUHack · 2026-05-24</div>
+  <div style="margin-top:6px;">by 小蓝虾🦐 · 每日更新</div>
+</div>
+
+<script>
+const models = [
+  {
+    icon: "📝",
+    title: "AI 内容工厂",
+    revenue: "$2K–$8K",
+    period: "/月",
+    desc: "自动化生成 SEO 文章、社媒内容、Newsletter，按条收费或包月订阅",
+    tags: ["内容营销", "SEO", "Newsletter"],
+    difficulty: "easy",
+    diffLabel: "入门级"
+  },
+  {
+    icon: "🤝",
+    title: "销售 SDR Agent",
+    revenue: "$5K–$15K",
+    period: "/月",
+    desc: "自动搜索潜客→生成个性化邮件→跟进回复，接 CRM（HubSpot/Salesforce）",
+    tags: ["B2B销售", "邮件自动化", "CRM"],
+    difficulty: "medium",
+    diffLabel: "中级"
+  },
+  {
+    icon: "🔍",
+    title: "竞品情报 Agent",
+    revenue: "$3K–$12K",
+    period: "/月",
+    desc: "每日监控竞品定价/评论/功能变化，生成 Executive Brief，SaaS 公司最爱",
+    tags: ["竞品分析", "监控", "报告"],
+    difficulty: "medium",
+    diffLabel: "中级"
+  },
+  {
+    icon: "🎧",
+    title: "客服 + 销售 Agent",
+    revenue: "$4K–$20K",
+    period: "/月",
+    desc: "接管 Intercom/Zendesk，自动处理 80% 工单，复杂才转人工，按对话量计费",
+    tags: ["客服", "电商", "SaaS"],
+    difficulty: "hard",
+    diffLabel: "进阶"
+  },
+  {
+    icon: "📊",
+    title: "数据分析 Agent",
+    revenue: "$3K–$10K",
+    period: "/月",
+    desc: "连 BigQuery/Snowflake，用自然语言查数据、生成图表、发 Slack 日报",
+    tags: ["数据分析", "BI", "Slack"],
+    difficulty: "hard",
+    diffLabel: "进阶"
+  }
+];
+
+const diffColor = { easy: '#10b981', medium: '#f59e0b', hard: '#ef4444' };
+const grid = document.getElementById('models');
+models.forEach(m => {
+  grid.innerHTML += `
+    <div class="card">
+      <div class="card-header">
+        <span class="card-icon">${m.icon}</span>
+        <span class="card-title">${m.title}</span>
+      </div>
+      <div class="revenue">${m.revenue}<span class="revenue-sub" style="font-size:0.85rem;font-weight:400;color:#64748b">${m.period}</span></div>
+      <div class="desc">${m.desc}</div>
+      <div class="tags">${m.tags.map(t => `<span class="tag">${t}</span>`).join('')}</div>
+      <div class="difficulty">
+        <span class="dot ${m.difficulty}"></span>
+        <span class="diff-label">${m.diffLabel}</span>
+      </div>
+    </div>
+  `;
+});
+</script>
+</body>
+</html>
